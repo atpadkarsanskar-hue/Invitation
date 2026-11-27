@@ -883,7 +883,7 @@
       font-family: var(--sans);
       font-size: 12px;
       font-weight: 600;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
       cursor: pointer;
       text-decoration: none;
@@ -1648,7 +1648,6 @@
           id: "haldi",
           name: "Haldi",
           dateLabel: "Tue, 01 Dec · 8:00 pm",
-          place: "Garden Lawns",
           dressCode: "Wear yellow",
           swatch: "#F4C430",
           artType: "haldi",
@@ -1659,7 +1658,6 @@
           id: "mehendi",
           name: "Mehendi",
           dateLabel: "Mon, 30 Dec · 4:00 pm",
-          place: "The Courtyard",
           dressCode: "Wear green",
           swatch: "#2E7D32",
           artType: "mehendi",
@@ -1670,7 +1668,6 @@
           id: "baraat",
           name: "Baraat & Pheras",
           dateLabel: "Wed, 02 Dec · 12:16 pm",
-          place: "Lakeside Mandap",
           dressCode: "Red & gold",
           swatch: "linear-gradient(135deg, #9B111E 50%, #D4AF37 50%)",
           artType: "pheras",
@@ -2053,8 +2050,8 @@
           <div class="festivity-card">
             <div class="festivity-art">${getFunctionSVG(fn.artType)}</div>
             <div class="festivity-date">${fn.dateLabel}</div>
-            <h3 class="festivity-name">${fn.name}</h3>
-            <div class="festivity-venue">${fn.place}</div>
+            <h3 class="festivity-name" style="margin-bottom: ${fn.place ? '6px' : '14px'};">${fn.name}</h3>
+            ${fn.place ? `<div class="festivity-venue">${fn.place}</div>` : ""}
             <div class="dress-pill">
               <span class="swatch" style="background: ${fn.swatch};"></span>
               <span>${fn.dressCode}</span>
